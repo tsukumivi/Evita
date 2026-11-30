@@ -1,6 +1,6 @@
 cask "evita" do
-  version "1.1.0-nightly.20261129.31"
-  sha256 "e79ca9497818dcfe2a0146de889641019b6b6483ed4b9cc9f682745cb7bfd75e"
+  version "1.1.0-nightly.20261130.32"
+  sha256 "4009491301d7a6e6c6dc535e6f859893eb51400c106f6b6b80673a81a0397f9c"
 
   url "https://github.com/tsukumivi/Evita/releases/download/v#{version}/evita-v#{version}-macOS-ARM64.zip"
   name "Evita"
